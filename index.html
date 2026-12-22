@@ -262,4 +262,4 @@ $("saleMode").addEventListener("change",toggleSale);
 (async()=>{if(!supabase)return;try{const {data,error}=await supabase.auth.getSession();if(error)throw error;if(data.session){currentUser=data.session.user;currentRole=await getRole(currentUser);showApp();await loadProducts()}}catch(e){$("loginError").textContent="Sessiecontrole mislukt: "+(e.message||e);try{await supabase.auth.signOut()}catch(_){}showLogin()}})();
 </script>
 </body>
-</html>
+<!-- VEDO deployment refresh --> </html>
